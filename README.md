@@ -16,6 +16,10 @@
 - TypeScript / ESLint / Prettier
 - 패키지 매니저: bun 1.3.6
 
+## 요구 사항
+
+- bun 1.3.6 이상
+
 ## 시작하기
 
 ```bash
@@ -23,7 +27,7 @@ bun install
 bun dev
 ```
 
-개발 서버는 기본적으로 [http://localhost:3000](http://localhost:3000) 에서 열립니다.
+개발 서버는 기본적으로 [http://localhost:3000](http://localhost:3000) 에서 열립니다. 화면에서 `d` 키를 누르면 다크 모드를 전환할 수 있습니다.
 
 자주 쓰는 스크립트:
 
